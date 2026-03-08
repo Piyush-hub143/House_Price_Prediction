@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.tile-flip {
+  transform-style: preserve-3d;
+}
+
+.tile-flip[class*='bg-emerald'],
+.tile-flip[class*='bg-amber'],
+.tile-flip[class*='bg-slate-500'] {
+  animation: flip 0.45s ease both;
+}
+
+@keyframes flip {
+  0% {
+    transform: rotateX(0);
+  }
+  50% {
+    transform: rotateX(90deg);
+  }
+  100% {
+    transform: rotateX(0);
+  }
+}
